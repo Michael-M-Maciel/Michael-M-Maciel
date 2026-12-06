@@ -1,18 +1,17 @@
-# Olá! Eu sou o Michael 👨‍💻📊
+# Olá! Eu sou o Michael Maciel 👨‍💻
 
-### 🚀 Aspirante a Cientista de Dados | Estudante de Ciência da Computação
+### 🎓 Ciência da Computação • 5º período (UNIFG) — Recife/PE
+### 🚀 Em busca do primeiro estágio em IA e Dados
 
-Sou apaixonado por tecnologia, Inteligência Artificial e resolução de problemas complexos. Atualmente, estou focado em construir uma carreira sólida na área de Dados, unindo conhecimentos analíticos com minha base em desenvolvimento de software.
-
-Minha jornada começou no desenvolvimento Full Stack, o que me deu uma visão de ponta a ponta sobre como as aplicações e os dados fluem na web. Agora, estou direcionando essa lógica de programação para a extração de *insights*, modelagem de dados e, no futuro, Machine Learning.
+Sou estudante de Ciência da Computação, apaixonado por tecnologia e Inteligência Artificial. Comecei no desenvolvimento Full Stack, o que me deu uma visão de ponta a ponta de como aplicações e dados fluem na web — e agora estou direcionando essa base para dados e IA: extrair insights, modelar dados e, no futuro, construir produtos com Machine Learning e LLMs.
 
 ---
 
 ## 📊 Estatísticas do GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Michael-M-Maciel&show_icons=true&theme=tokyonight" height="170em"/>
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Michael-M-Maciel&layout=compact&theme=tokyonight&langs_count=10" height="170em"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=Michael-M-Maciel&show_icons=true&theme=tokyonight" height="170em"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Michael-M-Maciel&layout=compact&theme=tokyonight&langs_count=8" height="170em"/>
 </p>
 
 <p align="center">
@@ -27,13 +26,13 @@ Minha jornada começou no desenvolvimento Full Stack, o que me deu uma visão de
 
 ---
 
-## 🚀 O que estou aprendendo
+## 🌱 O que estou aprendendo agora
 
-- 🎓 Ciência da Computação (UNIFG)  
-- 💻 Full Stack (Python, HTML, CSS, JavaScript)  
-- 🗄️ SQL e MySQL  
-- 📊 Em breve: Pandas, NumPy, Power BI  
-- 🤖 Futuro: Machine Learning  
+- 🐍 **Python** — fundamentos concluídos, agora no módulo de funções (curso Python Impressionador, Hashtag Treinamentos)
+- 🗄️ **SQL e MySQL** — consultas, modelagem e regras de negócio
+- 💻 **Git e GitHub** — versionamento e portfólio
+
+**Próximos passos:** pandas e NumPy → APIs e JSON → fundamentos de LLMs → primeiro projeto de IA → RAG básico.
 
 ---
 
@@ -41,6 +40,7 @@ Minha jornada começou no desenvolvimento Full Stack, o que me deu uma visão de
 
 ### 💻 Linguagens
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ### 🌐 Web
@@ -53,15 +53,32 @@ Minha jornada começou no desenvolvimento Full Stack, o que me deu uma visão de
 
 ### ⚙️ Ferramentas
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
 ---
 
-## 📂 Projeto em Destaque
+## 📂 Projetos em destaque
 
-📊 **Fundamentos de SQL e Análise de Dados**  
-🔗 https://github.com/Michael-M-Maciel/Formacao_SQL.git  
+### 📊 Fundamentos de SQL e Análise de Dados
+🔗 https://github.com/Michael-M-Maciel/Formacao_SQL
 
-Projeto focado em consultas SQL, análise de dados e simulação de regras de negócio.
+Consultas SQL, análise de dados e simulação de regras de negócio com MySQL.
+
+### 🍞 Sistema de Delivery — Padaria Pão do Amanhã
+🔗 https://github.com/Michael-M-Maciel/Projeto_sistema_padaria_pao_do_amanha
+
+Projeto acadêmico de Engenharia de Software (modelo incremental), em Java.
+
+### 🤖 Detecção de Fraude em Cartão com Agente de IA
+🔗 https://github.com/Michael-M-Maciel/DIO_Bradesco_Agent_AI_Projeto_deteccao_fraude_cartao
+
+Projeto DIO / Bradesco com agente de IA para detecção de fraude, em Jupyter Notebook.
+
+### 🎥 Cerco Escolar — Visão Computacional
+🔗 https://github.com/Michael-M-Maciel/Projeto_CERCO_ESCOLAR_UNIFG
+
+Projeto para resolver um problema real usando visão computacional.
 
 ---
 
@@ -69,8 +86,8 @@ Projeto focado em consultas SQL, análise de dados e simulação de regras de ne
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/michael-maciel-96296b4a)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:michaelmaciel2@hotmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/michael_maciel.dev)
 
 ---
 
-⭐ *Transformando dados em decisões inteligentes*
-
+⭐ *Transformando dados em decisões inteligentes — um passo por vez.*
